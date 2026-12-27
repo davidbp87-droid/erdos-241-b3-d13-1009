@@ -43,3 +43,10 @@ Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes.
 AI disclosure: produced by Muse (Meta) Spark 1.3 at David Balsa's
 direction; he authorised the work and publication but did not personally
 check the mathematics. Not peer reviewed.
+
+## Reviewer note (Erdős Problem a Day review, 2026-12-27, submissions 7g12r4 / 5jbdd0: VERIFIED)
+
+This diameter-1009 set is correct but is superseded by our later
+diameter-999 set (erdos-241-b3-d13-999; EPAD review 5jbdd0), which the
+reviewer confirms gives D(13) ≤ 999, below the 1013 in O'Bryant's
+Table 2; optimality is not shown. Still finite/partial, no prize.
